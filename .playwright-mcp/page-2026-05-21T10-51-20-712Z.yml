@@ -1,0 +1,269 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e7]: Yearn.
+      - generic [ref=e8]:
+        - generic [ref=e9]: Dark romantasy · AI narrated
+        - heading "Your story. His voice. Your longing." [level=1] [ref=e10]:
+          - text: Your story.
+          - emphasis [ref=e11]: His voice.
+          - text: Your longing.
+        - paragraph [ref=e13]: Choose your archetype, your tropes, and a whisper of detail. We write your dark romantasy — and narrate it, just for you.
+        - button "Begin your story" [ref=e14] [cursor=pointer]
+      - generic [ref=e15]: First 2 minutes free · No account needed
+    - generic:
+      - generic:
+        - generic:
+          - button "Back":
+            - img
+            - text: Back
+          - generic: Yearn.
+        - heading "Who holds the power?" [level=2]:
+          - text: Who holds
+          - emphasis: the power?
+        - paragraph: Choose the archetype at the centre of your story.
+        - generic:
+          - generic:
+            - img "The Fae Lord"
+            - generic: The Fae Lord
+          - generic:
+            - img "The Cursed Prince"
+            - generic: The Cursed Prince
+          - generic:
+            - img "The Shadow Wraith"
+            - generic: The Shadow Wraith
+          - generic:
+            - img "The Dark Warlock"
+            - generic: The Dark Warlock
+          - generic:
+            - img "The Fallen God"
+            - generic: The Fallen God
+          - generic:
+            - img "The Immortal"
+            - generic: The Immortal
+        - generic:
+          - button "Continue" [disabled]
+    - generic:
+      - generic:
+        - generic:
+          - button "Back":
+            - img
+            - text: Back
+          - generic: Yearn.
+        - heading "What does your heart crave?" [level=2]:
+          - text: What does
+          - emphasis: your heart crave?
+        - paragraph: Choose up to three tropes. They'll shape the tension.
+        - generic:
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: Enemies to Lovers
+              - generic: Hatred that curdles into something far more dangerous.
+            - generic:
+              - img
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: He's Been Watching
+              - generic: She had no idea. He had always known.
+            - generic:
+              - img
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: Forbidden Bargain
+              - generic: The price seemed small. It never is.
+            - generic:
+              - img
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: Fated Mates
+              - generic: The universe chose. Neither of them asked.
+            - generic:
+              - img
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: Slow Burn
+              - generic: Every almost-touch is its own kind of agony.
+            - generic:
+              - img
+          - generic:
+            - generic:
+              - generic: 
+            - generic:
+              - generic: Touch Her and Die
+              - generic: He is possessive in ways that should not feel like safety.
+            - generic:
+              - img
+        - generic:
+          - button "Continue" [disabled]
+    - generic:
+      - generic:
+        - generic:
+          - button "Back":
+            - img
+            - text: Back
+          - generic: Yearn.
+        - heading "One last whisper." [level=2]:
+          - text: One last
+          - emphasis: whisper.
+        - paragraph: Add a detail — or leave it to fate.
+        - generic:
+          - generic: Your story so far
+          - generic:
+            - generic: Nothing chosen yet.
+        - textbox "she doesn't know he's been watching her for centuries... he left a thornrose on her windowsill every new moon..."
+        - paragraph: “The best stories begin with the things you can't say out loud.”
+        - generic:
+          - button "Continue"
+    - generic:
+      - generic:
+        - generic:
+          - button "Back":
+            - img
+            - text: Back
+          - generic: Yearn.
+        - heading "Who tells your story?" [level=2]:
+          - text: Who tells
+          - emphasis: your story?
+        - paragraph: Choose the voice that narrates your dark romantasy.
+        - generic:
+          - generic:
+            - button "Preview The Velvet Narrator":
+              - img
+            - generic:
+              - generic: The Velvet Narrator
+              - generic: Deep, slow, intimate. He reads to you like a secret.
+            - generic:
+              - img
+          - generic:
+            - button "Preview The Raw Narrator":
+              - img
+            - generic:
+              - generic: The Raw Narrator
+              - generic: Rough, low, breathless. He tells it like a confession.
+            - generic:
+              - img
+          - generic:
+            - button "Preview The Cold Narrator":
+              - img
+            - generic:
+              - generic: The Cold Narrator
+              - generic: Crisp, controlled, aristocratic. He never raises his voice.
+            - generic:
+              - img
+        - generic:
+          - button "Weave my story"
+    - generic:
+      - generic:
+        - paragraph: Weaving your story…
+    - generic:
+      - generic:
+        - generic:
+          - img "Story cover"
+          - generic:
+            - generic: Yearn.
+            - button "✦ New story"
+          - generic:
+            - generic: The Fae Lord · Enemies to Lovers
+            - generic:
+              - text: The Court of
+              - emphasis: Unspoken Things
+            - generic: Generated for you · 14 min listen
+        - generic:
+          - generic:
+            - paragraph:
+              - strong: She had been warned about the Fae Lord of the Thornwood.
+              - text: Every elder in the village had carved that warning into her childhood like a scar — do not look at his court, do not accept his fruit, do not let his name rest too long on your tongue.
+            - paragraph:
+              - strong: Maren had done all three before her seventeenth winter.
+            - paragraph: Now, a decade later, she stood at the border of his forest with a debt she had not made and a name she could not stop saying. The trees did not behave like trees. They leaned. They listened.
+            - paragraph:
+              - text: She was not afraid. She was, however,
+              - strong: furious
+              - text: — which her mother had always said amounted to the same thing.
+          - generic:
+            - generic: Your preview has ended
+            - generic:
+              - text: Don't leave her
+              - text: at the border.
+            - paragraph: Unlock the full 14-minute story and hear how this ends.
+            - button "Unlock this story — €2.49"
+            - paragraph: or €7.99 / month for unlimited stories
+    - generic:
+      - generic:
+        - generic:
+          - img "Story cover"
+          - generic:
+            - generic: Yearn.
+            - button "✦ New story"
+          - generic:
+            - generic: The Fae Lord · Enemies to Lovers
+            - generic:
+              - text: The Court of
+              - emphasis: Unspoken Things
+            - generic: Generated for you · 14 min listen
+            - generic:
+              - img
+              - text: Unlocked
+        - generic:
+          - generic:
+            - paragraph:
+              - strong: She had been warned about the Fae Lord of the Thornwood.
+              - text: Every elder in the village had carved that warning into her childhood like a scar — do not look at his court, do not accept his fruit, do not let his name rest too long on your tongue.
+            - paragraph:
+              - strong: Maren had done all three before her seventeenth winter.
+            - paragraph: Now, a decade later, she stood at the border of his forest with a debt she had not made and a name she could not stop saying. The trees did not behave like trees. They leaned. They listened.
+            - paragraph:
+              - text: She was not afraid. She was, however,
+              - strong: furious
+              - text: — which her mother had always said amounted to the same thing.
+            - paragraph: The Fae Lord stepped from the shadow of the oldest oak as though he had been part of it. He wore no crown. He needed none. Power did not require announcement — it simply occupied space, the way cold did, the way dark did, the way he did.
+            - paragraph: “You came back,” he said. Not a question. Never a question from him.
+            - paragraph:
+              - text: Maren lifted her chin.
+              - strong: “The debt isn't mine to carry.”
+              - text: Her voice only shook a little. She counted that as a victory.
+            - paragraph:
+              - text: "Something moved in his expression — not quite amusement, not quite hunger, but something that lived in the country between them. “No,” he agreed softly. “It was your grandmother's. But you came anyway.” He tilted his head, studying her the way old things studied mortal ones:"
+              - strong: with patience that felt like its own kind of threat.
+              - text: “Why?”
+            - paragraph: She had rehearsed this answer for three days. She had it perfect. Every word measured, every inflection correct. She opened her mouth.
+            - paragraph: What came out was the truth.
+            - paragraph: “Because I wanted to see you again.”
+            - paragraph:
+              - text: The forest went very still. Even the light seemed to hold its breath. And the Fae Lord of the Thornwood — who had not been surprised by anything in four hundred years — went quiet in a way that was different from his usual silence.
+              - strong: Softer. More dangerous.
+            - paragraph: He crossed the distance between them in three steps that felt like falling.
+    - generic:
+      - generic:
+        - generic:
+          - generic: 1:52
+          - generic: 14:00
+          - generic: free preview
+        - generic:
+          - button "Skip to start":
+            - img
+          - generic:
+            - button "-15s":
+              - img
+            - generic: "15"
+          - button:
+            - img
+          - generic:
+            - button "+15s":
+              - img
+            - generic: "15"
+          - button "Skip to end":
+            - img
+  - button "Open Next.js Dev Tools" [ref=e21] [cursor=pointer]:
+    - img [ref=e22]
+  - alert [ref=e25]
